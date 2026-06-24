@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+
+# Generated data and trained model are excluded (regenerate via scripts —
+# see README Quick start). Output plots ARE committed so they render
+# directly on GitHub without anyone needing to run the pipeline first.
+data/*.csv
+models/*.pkl
+outputs/*.json
+outputs/*.npy
